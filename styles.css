@@ -2178,6 +2178,344 @@ button, input, textarea {
   color: var(--ink-soft);
 }
 
+/* ==========================================================================
+   Role-Fit Matcher, Email Previewer, Visual Creative Cards & Mobile Bar
+   ========================================================================== */
+
+/* Role-Fit Matcher */
+.matcher-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+}
+
+.role-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.role-pill {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-tint);
+  font-weight: 700;
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.role-pill:hover {
+  border-color: var(--ink);
+}
+
+.role-pill.active {
+  background: var(--ink);
+  color: #FFFFFF;
+  border-color: var(--ink);
+}
+
+.matcher-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.matcher-main {
+  background: var(--surface-tint);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+}
+
+.matcher-main h3 {
+  margin: 6px 0 8px;
+  font-size: 1.3rem;
+}
+
+.matcher-main p {
+  margin: 0 0 16px;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.matcher-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.matcher-chips span {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.matcher-proof {
+  background: var(--ink);
+  color: #FFFFFF;
+  border-radius: var(--radius-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.matcher-proof ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #CBD5E1;
+  font-size: 0.86rem;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+/* Email Marketing Campaign Previewer */
+.email-studio {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.email-type-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.email-type-btn {
+  text-align: left;
+  padding: 15px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.email-type-btn strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 3px;
+}
+
+.email-type-btn span {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.email-type-btn.active {
+  background: var(--coral-soft);
+  border-color: var(--accent);
+}
+
+.email-inbox-frame {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.email-meta-bar {
+  background: var(--surface-tint);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 20px;
+  font-size: 0.82rem;
+}
+
+.email-meta-bar div {
+  margin-bottom: 4px;
+}
+
+.email-meta-bar div:last-child {
+  margin-bottom: 0;
+}
+
+.email-body-card {
+  padding: 24px;
+}
+
+.email-hero-box {
+  background: linear-gradient(135deg, #0F172A, #0F766E);
+  color: #FFFFFF;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.email-hero-box h4 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+}
+
+.email-hero-box p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: #CCFBF1;
+}
+
+.email-copy-text {
+  margin: 0 0 18px;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.email-cta-btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.86rem;
+  padding: 10px 18px;
+  border-radius: 999px;
+}
+
+/* Visual Creative Showcase Cards */
+.creative-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.creative-mockup {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mockup-art {
+  border-radius: var(--radius-md);
+  padding: 22px 20px;
+  min-height: 210px;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.art-navy { background: linear-gradient(145deg, #1B365D, #0F172A); }
+.art-teal { background: linear-gradient(145deg, #0D9488, #115E59); }
+.art-coral { background: linear-gradient(145deg, #E85D2F, #9A3412); }
+
+.mockup-art .art-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+  text-transform: uppercase;
+}
+
+.mockup-art h4 {
+  margin: 8px 0 6px;
+  font-size: 1.25rem;
+  line-height: 1.18;
+}
+
+.mockup-art p {
+  margin: 0;
+  font-size: 0.82rem;
+  opacity: 0.9;
+}
+
+.art-pill {
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.mockup-meta strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 3px;
+}
+
+.mockup-meta span {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* Mobile Sticky Quick-Action Bar */
+.mobile-sticky-bar {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .matcher-grid,
+  .email-studio,
+  .creative-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  body {
+    padding-bottom: 72px;
+  }
+
+  .mobile-sticky-bar {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    z-index: 90;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    padding: 7px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .mobile-sticky-bar a {
+    text-align: center;
+    padding: 9px 6px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+
+  .mobile-sticky-bar a.bar-wa {
+    background: #16A34A;
+  }
+
+  .mobile-sticky-bar a.bar-mail {
+    background: var(--accent);
+  }
+}
+
+@media print {
+  .mobile-sticky-bar {
+    display: none !important;
+  }
+}
+
 @media (max-width: 1024px) {
   .creative-studio-grid,
   .calc-grid,

@@ -550,4 +550,126 @@
       }
     });
   }
+
+  // 15. Interactive Role-Fit Matcher (Skills & Overview)
+  const roleMatcherData = {
+    smm: {
+      badge: '100% MATCH · SOCIAL MEDIA EXECUTIVE',
+      title: 'Organic Community Growth & Daily Channel Ownership',
+      summary:
+        'Proven track record growing 12K organic followers in 8 months and managing social accounts + content calendars for 3–5 clients monthly alongside We Hire India operations.',
+      chips: ['Social Media Marketing (SMM)', 'Content Calendars', 'Organic Growth', 'Audience Engagement', 'Canva', 'Meta Business Suite'],
+      points: [
+        'Plan and execute monthly social strategies with consistent posting cadence.',
+        'Design carousels, reels covers, and brand posts rapidly in Canva.',
+        'Track reach, saves, and engagement velocity inside Meta Business Suite.'
+      ]
+    },
+    perf: {
+      badge: '100% MATCH · PERFORMANCE MARKETING ASSOCIATE',
+      title: 'Meta & Google Ads Execution with Analytics Tracking',
+      summary:
+        'Hands-on setup and optimization of Meta Ads (Facebook & Instagram) and Google Ads campaigns to drive qualified leads and website traffic, backed by GA4 & Meta reporting.',
+      chips: ['Meta Ads (FB & IG)', 'Google Ads', 'Lead & Traffic Funnels', 'Google Analytics', 'Meta Business Suite', 'Reporting & Insights'],
+      points: [
+        'Structure TOF/MOF/BOF campaigns and split-test ad creatives & copy hooks.',
+        'Monitor CPC, CTR, and landing page engagement in Google Analytics.',
+        'Deliver clear weekly performance summaries with budget optimization steps.'
+      ]
+    },
+    content: {
+      badge: '100% MATCH · CONTENT & BRAND EXECUTIVE',
+      title: 'Visual Brand Identity, Copywriting & Email Nurture',
+      summary:
+        'Combines Canva creative design, content planning, SEO fundamentals, and email marketing to build consistent brand recognition across touchpoints.',
+      chips: ['Content Marketing', 'Brand Building', 'Creative Design (Canva)', 'SEO', 'Email Marketing', 'English & Hindi Copy'],
+      points: [
+        'Create cohesive posts, multi-slide carousels, and promotional campaign assets.',
+        'Write high-intent hooks and bilingual (English + Hindi) audience messaging.',
+        'Support organic search visibility and email campaigns to retain audience attention.'
+      ]
+    },
+    generalist: {
+      badge: '100% MATCH · DIGITAL MARKETING GENERALIST',
+      title: 'End-to-End Multi-Channel Execution from Day One',
+      summary:
+        'Ideal for fast-moving teams seeking one executive who bridges organic social, Canva design, paid ads, SEO, email, and team coordination.',
+      chips: ['SMM + Strategy', 'Meta & Google Ads', 'Canva Design', 'SEO & Email', 'Google Analytics', 'Cross-Team Coordination'],
+      points: [
+        'We Hire India (2024–2026) experience collaborating across internal teams.',
+        'Agency-pace multitasking handling 3–5 concurrent freelance client accounts.',
+        'Strong business grounding with a BBA from Maharshi Dayanand University (2023–2026).'
+      ]
+    }
+  };
+
+  const rolePills = document.querySelectorAll('.role-pill');
+  rolePills.forEach((pill) => {
+    pill.addEventListener('click', () => {
+      const data = roleMatcherData[pill.dataset.role];
+      if (!data) return;
+      rolePills.forEach((p) => p.classList.remove('active'));
+      pill.classList.add('active');
+
+      const badge = document.getElementById('matcherBadge');
+      const title = document.getElementById('matcherTitle');
+      const summary = document.getElementById('matcherSummary');
+      const chips = document.getElementById('matcherChips');
+      const points = document.getElementById('matcherPoints');
+
+      if (badge) badge.textContent = data.badge;
+      if (title) title.textContent = data.title;
+      if (summary) summary.textContent = data.summary;
+      if (chips) chips.innerHTML = data.chips.map((c) => `<span>${c}</span>`).join('');
+      if (points) points.innerHTML = data.points.map((pt) => `<li>${pt}</li>`).join('');
+    });
+  });
+
+  // 16. Email Marketing Campaign Previewer
+  const emailData = {
+    welcome: {
+      subject: 'Welcome! Here is your 3-step brand visibility checklist',
+      preheader: 'Practical organic + paid wins you can apply this week.',
+      heroTitle: 'Turn Social Views Into Consistent Inquiries',
+      heroSub: 'Structured content calendars + clear CTAs built for busy teams.',
+      body:
+        'Hi there — thanks for connecting with us. Most brands post consistently yet struggle to convert attention into leads. Inside this short guide, we share our 3-part framework covering profile positioning, carousel hooks, and retargeting follow-ups.',
+      cta: 'Download the Checklist →'
+    },
+    digest: {
+      subject: 'This Week’s Growth Brief: What Drove 2x More Saves',
+      preheader: 'Key takeaways from our latest content & Meta Ads experiments.',
+      heroTitle: 'Weekly Digital Insights & Campaign Wins',
+      heroSub: 'Curated from Meta Business Suite & Google Analytics reviews.',
+      body:
+        'Educational carousels outperformed single-image announcements again this week. By pairing a direct problem hook on Slide 1 with a clear takeaway on Slide 5, save rates climbed while retargeting audiences stayed warm for Meta Lead Ads.',
+      cta: 'Read Full Breakdown →'
+    },
+    promo: {
+      subject: 'Ready to scale your social presence before next quarter?',
+      preheader: 'Book a quick 15-minute campaign audit slot.',
+      heroTitle: 'Full-Funnel Growth Support for Your Brand',
+      heroSub: 'Content Calendars • Canva Creatives • Meta & Google Ads',
+      body:
+        'Looking for consistent execution across social media, creatives, and lead generation? Let’s review your current channels and map out your next 30 days of organic content and targeted ad campaigns.',
+      cta: 'Schedule 15-Min Call →'
+    }
+  };
+
+  const emailBtns = document.querySelectorAll('.email-type-btn');
+  emailBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const data = emailData[btn.dataset.email];
+      if (!data) return;
+      emailBtns.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.getElementById('emailSubject').textContent = data.subject;
+      document.getElementById('emailPreheader').textContent = data.preheader;
+      document.getElementById('emailHeroTitle').textContent = data.heroTitle;
+      document.getElementById('emailHeroSub').textContent = data.heroSub;
+      document.getElementById('emailBodyCopy').textContent = data.body;
+      document.getElementById('emailCtaBtn').textContent = data.cta;
+    });
+  });
 })();

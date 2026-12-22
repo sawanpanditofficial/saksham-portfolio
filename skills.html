@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Skills &amp; Marketing Tools — Saksham | Digital Marketing Executive</title>
   <meta name="description" content="Explore Saksham's 5 digital marketing skill domains and daily tools: Canva, Meta Business Suite, Google Analytics, and Google Ads." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Skills &amp; Marketing Stack — Saksham" />
+  <meta property="og:description" content="Social Media, Content &amp; Brand, Meta &amp; Google Ads, SEO &amp; Email, Analytics — plus interactive Role-Fit Matcher." />
+  <meta property="og:image" content="https://sawanpanditofficial.github.io/saksham-portfolio/og-preview.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -36,7 +41,7 @@
           <span class="dot-live" aria-hidden="true"></span>
           Recruiter Brief
         </button>
-        <button type="button" class="btn btn-outline btn-sm" id="printResumeBtn">Save PDF</button>
+        <a href="Saksham_Resume.pdf" download="Saksham_Digital_Marketing_Resume.pdf" class="btn btn-outline btn-sm">Resume PDF</a>
         <a href="contact.html" class="btn btn-primary btn-sm">Schedule Interview</a>
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span>
@@ -52,7 +57,7 @@
       <a href="contact.html">Hire Me</a>
       <div class="mobile-nav-actions">
         <button type="button" class="btn btn-outline btn-sm" id="mobileBriefBtn">Recruiter Brief</button>
-        <button type="button" class="btn btn-primary btn-sm" id="mobilePrintBtn">Save PDF</button>
+        <a href="Saksham_Resume.pdf" download="Saksham_Digital_Marketing_Resume.pdf" class="btn btn-primary btn-sm">Resume PDF</a>
       </div>
     </div>
   </header>
@@ -184,7 +189,61 @@
       </div>
     </section>
 
-    <section class="section section-alt">
+    <!-- INTERACTIVE ROLE-FIT MATCHER -->
+    <section class="section section-alt" id="role-matcher" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">RECRUITER SCREENING TOOL</span>
+            <h2 class="section-title">Role-Fit Matcher</h2>
+          </div>
+          <p class="section-desc">
+            Select the role you are hiring for to immediately see Saksham’s matching skills, tools, and Day-1 deliverables.
+          </p>
+        </div>
+
+        <div class="matcher-wrap">
+          <div class="role-pills" role="group" aria-label="Select open role">
+            <button type="button" class="role-pill active" data-role="smm">Social Media Executive</button>
+            <button type="button" class="role-pill" data-role="perf">Performance Marketing Associate</button>
+            <button type="button" class="role-pill" data-role="content">Content &amp; Brand Executive</button>
+            <button type="button" class="role-pill" data-role="generalist">Digital Marketing Generalist</button>
+          </div>
+
+          <div class="matcher-grid">
+            <div class="matcher-main">
+              <span class="mono-badge" id="matcherBadge">100% MATCH · SOCIAL MEDIA EXECUTIVE</span>
+              <h3 id="matcherTitle">Organic Community Growth &amp; Daily Channel Ownership</h3>
+              <p id="matcherSummary">
+                Proven track record growing 12K organic followers in 8 months and managing social accounts + content calendars for 3–5 clients monthly alongside We Hire India operations.
+              </p>
+              <div class="matcher-chips" id="matcherChips">
+                <span>Social Media Marketing (SMM)</span>
+                <span>Content Calendars</span>
+                <span>Organic Growth</span>
+                <span>Audience Engagement</span>
+                <span>Canva</span>
+                <span>Meta Business Suite</span>
+              </div>
+            </div>
+
+            <div class="matcher-proof">
+              <div>
+                <span class="mono-tag" style="color:#99F6E4;">WEEK-1 DELIVERABLES</span>
+                <ul id="matcherPoints" style="margin-top:10px;">
+                  <li>Plan and execute monthly social strategies with consistent posting cadence.</li>
+                  <li>Design carousels, reels covers, and brand posts rapidly in Canva.</li>
+                  <li>Track reach, saves, and engagement velocity inside Meta Business Suite.</li>
+                </ul>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-sm" style="background:var(--accent); align-self:flex-start;">Invite Saksham to Interview →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-reveal>
       <div class="container">
         <div class="section-head">
           <div>
@@ -292,6 +351,12 @@
         <button type="button" class="btn btn-primary" id="modalPrintBtn">Print / Save PDF</button>
       </div>
     </div>
+  </div>
+
+  <div class="mobile-sticky-bar" aria-label="Quick recruiter contact">
+    <a href="tel:+917428479212">Call</a>
+    <a href="https://wa.me/917428479212?text=Hi%20Saksham%2C%20we%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="bar-wa">WhatsApp</a>
+    <a href="mailto:Ssaksham1235@gmail.com" class="bar-mail">Email</a>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

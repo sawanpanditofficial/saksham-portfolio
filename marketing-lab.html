@@ -4,7 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Marketing Lab &amp; Strategy Playbooks — Saksham</title>
-  <meta name="description" content="Explore Saksham's digital marketing execution across organic growth (12K followers in 8 months), Meta &amp; Google Ads funnels, content calendars, and reporting." />
+  <meta name="description" content="Explore Saksham's digital marketing execution across organic growth (12K followers in 8 months), Meta &amp; Google Ads funnels, content calendars, email marketing, and reporting." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Marketing Lab &amp; Simulators — Saksham" />
+  <meta property="og:description" content="Interactive Instagram Carousel, Meta Ad &amp; SERP previewer, Email Campaign mockup, and Paid Ads CPL calculator." />
+  <meta property="og:image" content="https://sawanpanditofficial.github.io/saksham-portfolio/og-preview.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -36,7 +41,7 @@
           <span class="dot-live" aria-hidden="true"></span>
           Recruiter Brief
         </button>
-        <button type="button" class="btn btn-outline btn-sm" id="printResumeBtn">Save PDF</button>
+        <a href="Saksham_Resume.pdf" download="Saksham_Digital_Marketing_Resume.pdf" class="btn btn-outline btn-sm">Resume PDF</a>
         <a href="contact.html" class="btn btn-primary btn-sm">Schedule Interview</a>
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span>
@@ -52,7 +57,7 @@
       <a href="contact.html">Hire Me</a>
       <div class="mobile-nav-actions">
         <button type="button" class="btn btn-outline btn-sm" id="mobileBriefBtn">Recruiter Brief</button>
-        <button type="button" class="btn btn-primary btn-sm" id="mobilePrintBtn">Save PDF</button>
+        <a href="Saksham_Resume.pdf" download="Saksham_Digital_Marketing_Resume.pdf" class="btn btn-primary btn-sm">Resume PDF</a>
       </div>
     </div>
   </header>
@@ -440,11 +445,108 @@
             </div>
           </div>
         </div>
+
+        <!-- 3 Visual Creative Mockup Cards -->
+        <div class="creative-cards-grid">
+          <article class="creative-mockup">
+            <div class="mockup-art art-navy">
+              <span class="art-kicker">CANVA CAMPAIGN VISUAL · 01</span>
+              <div>
+                <h4>Build Employer Presence Where Talent Scrolls</h4>
+                <p>Consistent social storytelling &amp; promotional branding creatives.</p>
+              </div>
+              <span class="art-pill">We Hire India Style</span>
+            </div>
+            <div class="mockup-meta">
+              <strong>Brand &amp; Recruitment Creative</strong>
+              <span>Structured hierarchy for LinkedIn, Instagram &amp; Facebook feeds.</span>
+            </div>
+          </article>
+
+          <article class="creative-mockup">
+            <div class="mockup-art art-teal">
+              <span class="art-kicker">CANVA CAROUSEL KIT · 02</span>
+              <div>
+                <h4>0 → 12K Organic Growth Blueprint</h4>
+                <p>Save-worthy educational slides engineered for shares &amp; retention.</p>
+              </div>
+              <span class="art-pill">8-Month Sprint</span>
+            </div>
+            <div class="mockup-meta">
+              <strong>Organic Carousel System</strong>
+              <span>Reusable brand templates enabling 3–5 monthly client calendars.</span>
+            </div>
+          </article>
+
+          <article class="creative-mockup">
+            <div class="mockup-art art-coral">
+              <span class="art-kicker">META &amp; GOOGLE ADS · 03</span>
+              <div>
+                <h4>High-Intent Lead Capture Funnel</h4>
+                <p>Paired ad visuals, search intent copy &amp; conversion tracking.</p>
+              </div>
+              <span class="art-pill">GA4 + Meta Suite</span>
+            </div>
+            <div class="mockup-meta">
+              <strong>Performance Ad Creative</strong>
+              <span>Split-tested hooks optimized weekly against CPL &amp; CTR goals.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMAIL MARKETING CAMPAIGN PREVIEWER -->
+    <section class="section" id="email-studio" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">EMAIL MARKETING &amp; RETENTION</span>
+            <h2 class="section-title">Email Campaign Previewer</h2>
+          </div>
+          <p class="section-desc">
+            Switch campaign types to see how Saksham structures subject lines, preheaders, value-led body copy, and conversion CTAs.
+          </p>
+        </div>
+
+        <div class="email-studio">
+          <div class="email-type-list" role="group" aria-label="Select email campaign type">
+            <button type="button" class="email-type-btn active" data-email="welcome">
+              <strong>01 · Welcome &amp; Lead Nurture</strong>
+              <span>First-touch email after a Meta Lead Form or website signup.</span>
+            </button>
+            <button type="button" class="email-type-btn" data-email="digest">
+              <strong>02 · Weekly Value Digest</strong>
+              <span>Retention newsletter sharing top social insights &amp; educational tips.</span>
+            </button>
+            <button type="button" class="email-type-btn" data-email="promo">
+              <strong>03 · Direct Consultation / Offer</strong>
+              <span>Conversion-focused email driving booked calls and inquiries.</span>
+            </button>
+          </div>
+
+          <div class="email-inbox-frame">
+            <div class="email-meta-bar">
+              <div><strong>Subject:</strong> <span id="emailSubject">Welcome! Here is your 3-step brand visibility checklist</span></div>
+              <div><strong>Preheader:</strong> <span id="emailPreheader">Practical organic + paid wins you can apply this week.</span></div>
+            </div>
+            <div class="email-body-card">
+              <div class="email-hero-box">
+                <h4 id="emailHeroTitle">Turn Social Views Into Consistent Inquiries</h4>
+                <p id="emailHeroSub">Structured content calendars + clear CTAs built for busy teams.</p>
+              </div>
+              <p class="email-copy-text" id="emailBodyCopy">
+                Hi there — thanks for connecting with us. Most brands post consistently yet struggle to convert attention into leads. Inside this short guide, we share our 3-part framework covering profile positioning, carousel hooks, and retargeting follow-ups.
+              </p>
+              <span class="email-cta-btn" id="emailCtaBtn">Download the Checklist →</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- INTERACTIVE PAID ADS ROI SIMULATOR -->
-    <section class="section" id="roi-calculator" data-reveal>
+    <section class="section section-alt" id="roi-calculator" data-reveal>
       <div class="container">
         <div class="section-head">
           <div>
@@ -504,7 +606,7 @@
     </section>
 
     <!-- 30-60-90 DAY ONBOARDING PLAN FOR ORGANIZATIONS -->
-    <section class="section section-alt" data-reveal>
+    <section class="section" data-reveal>
       <div class="container">
         <div class="section-head">
           <div>
@@ -615,6 +717,12 @@
         <button type="button" class="btn btn-primary" id="modalPrintBtn">Print / Save PDF</button>
       </div>
     </div>
+  </div>
+
+  <div class="mobile-sticky-bar" aria-label="Quick recruiter contact">
+    <a href="tel:+917428479212">Call</a>
+    <a href="https://wa.me/917428479212?text=Hi%20Saksham%2C%20we%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="bar-wa">WhatsApp</a>
+    <a href="mailto:Ssaksham1235@gmail.com" class="bar-mail">Email</a>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
